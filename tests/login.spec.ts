@@ -3,7 +3,7 @@ import test from "@playwright/test";
 test("Test to verify Create Lead function", async({page})=>{
 
 //load the url
-await page.goto("https://leaftaps.com/opentaps/control/main");
+await page.goto("https://leaftaps.com/opentaps/control");
 
 await page.getByRole('textbox', { name: 'USERNAME' }).fill('demosalesmanager');
 await page.getByRole('textbox', { name: 'PASSWORD' }).fill('crmsfa');
